@@ -1,0 +1,67 @@
+/* ===== DASHBOARD DESIGN ===== */
+.dashboard{
+display:grid;
+grid-template-columns: repeat(auto-fit, minmax(140px,1fr));
+gap:15px;
+padding:20px;
+}
+
+.card{
+background: linear-gradient(135deg,#ff0000,#000);
+color:#fff;
+padding:25px;
+text-align:center;
+border-radius:15px;
+font-size:18px;
+cursor:pointer;
+transition:0.3s;
+box-shadow:0 0 10px rgba(255,0,0,0.4);
+}
+
+.card:hover{
+transform:scale(1.08);
+background: linear-gradient(135deg,#000,#ff0000);
+}
+
+/* تحسين شكل select */
+select, input{
+outline:none;
+border:2px solid transparent;
+transition:0.3s;
+}
+
+select:focus, input:focus{
+border-color:red;
+box-shadow:0 0 5px red;
+}
+/* ==== PATCH: ارجاع ستايل الأزرار ==== */
+button{
+  background:#ff0000 !important;
+  color:#fff !important;
+  border:none !important;
+  padding:12px !important;
+  border-radius:10px !important;
+  font-weight:bold;
+  transition:.2s;
+}
+button:hover{
+  background:#b30000 !important;
+  transform:scale(1.03);
+}
+
+/* ==== PATCH: ارجاع الألوان العامة ==== */
+body{
+  background:#000 !important;
+  color:#fff !important;
+}
+
+/* ==== PATCH: الكروت من غير ما تبوّظ القديم ==== */
+.dashboard{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:15px;
+}
+.card{
+  background:#111 !important;
+  border:2px solid red;
+}

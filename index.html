@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>JOMO Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="loginBox">
+<h2>تسجيل الدخول</h2>
+
+<input id="username" placeholder="اسم المستخدم">
+<input id="password" type="password" placeholder="كلمة المرور">
+
+<button onclick="login()">دخول</button>
+</div>
+
+<div id="home" style="display:none">
+
+<h2>JOMO Store</h2>
+
+<div class="dashboard">
+
+<div class="card" onclick="go('add.html')">📦<br>إضافة منتج</div>
+<div class="card" onclick="go('sales.html')">💰<br>بيع</div>
+<div class="card" onclick="go('invoice.html')">🧾<br>فواتير</div>
+<div class="card" onclick="go('search.html')">🔍<br>المخزن</div>
+<div class="card" onclick="showProfit()">📊<br>الأرباح</div>
+<div class="card" onclick="logout()">🚪<br>خروج</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
